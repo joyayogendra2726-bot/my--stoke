@@ -1,16 +1,14 @@
 {
-  "name": "my-stoke",
-  "version": "1.0.0",
-  "description": "My Stoke — India Share Portfolio & Daily Market Color Tracker",
-  "scripts": {
-    "cap:sync": "npx cap sync android"
-  },
+  "name": "routine-practice",
+  "version": "3.2.0",
+  "description": "Routine Practice \u2014 Daily Habit & Momentum Tracker",
   "dependencies": {
-    "@capacitor/android": "^7.0.0",
-    "@capacitor/app": "^7.0.0",
-    "@capacitor/core": "^7.0.0"
+    "@capacitor/core": "^6.1.0",
+    "@capacitor/android": "^6.1.0",
+    "@capacitor/local-notifications": "^6.1.0",
+    "cordova-plugin-purchase": "^13.11.1"
   },
   "devDependencies": {
-    "@capacitor/cli": "^7.0.0"
+    "@capacitor/cli": "^6.1.0"
   }
 }
