@@ -1,8 +1,6 @@
 {
-  "appId": "com.mystoke.india",
-  "appName": "My Stoke",
+  "appId": "com.routinepractice.app",
+  "appName": "Routine Practice",
   "webDir": "www",
-  "server": {
-    "androidScheme": "https"
-  }
+  "bundledWebRuntime": false
 }
