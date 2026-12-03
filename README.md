@@ -1,18 +1,14 @@
-# My Stoke — India Share Portfolio & Daily Market Color Tracker
+# Routine Practice (v3.2.0)
 
-## Features
-- **Purchased Shares Tracker**: Add qty, buy average, target, stop-loss, and 52-week range.
-- **Today's Market Color (Green / Red)**: Instant daily trend badge + Overall Net P&L.
-- **Family Portfolio Mode**: Switch between Self, Family, or All Combined.
-- **1-Tap Broker CSV Import**: Import Zerodha / Groww / Standard CSV holdings without broker password.
-- **3 Languages**: English, ગુજરાતી, and हिन्दी.
-- **Central Live Price API**: Connect `backend/server.js` (deploy on Render/Railway) — no user Google Sheets needed.
+Daily Habit & Momentum Tracker Android App (`com.routinepractice.app`).
 
-## GitHub + Capacitor 7 Android Setup (No PC Needed)
-1. Upload all files from this folder to a new GitHub repository (`my-stoke`).
-2. Go to **Actions** tab -> Run **Build My Stoke Android APK** -> Download `My-Stoke-Debug-APK` on your Oppo F29 Pro.
-3. For Mobile OTP & Gmail Login across devices, create a free project at `https://console.firebase.google.com/` and paste your keys into `www/firebase-config.example.js`.
-4. Deploy `backend/` on Render/Vercel and paste your `https://.../api/prices` URL inside the app's **Import / API** modal.
+## Files Included
+- `package.json` (Capacitor 6 + Local Notifications + Play Billing)
+- `capacitor.config.json` (`com.routinepractice.app`)
+- `icon-512.png` (512x512 App Icon)
+- `www/index.html` (Routine Practice v3.2 App)
+- `www/privacy.html` (Privacy Policy)
+- `.github/workflows/build-android.yml` (Builds AAB + APK + upload_certificate.pem, API 36, minSdk 24, versionCode 3)
+- `.gitignore`
 
-## SEBI & Play Store Compliance Note
-My Stoke is strictly a personal portfolio tracking tool. Do not add buy/sell tips or advisory calls without a SEBI Registered Analyst license.
+**Important:** Keep your existing `routinepractice-release.keystore` in your GitHub repository root!
